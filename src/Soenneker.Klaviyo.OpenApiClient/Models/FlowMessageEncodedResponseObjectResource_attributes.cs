@@ -79,7 +79,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowEmail"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowInternalAlert"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowSms"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWebhook"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsApp"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowEmail"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowInternalAlert"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowSms"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWebhook"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsApp"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FlowMessageEncodedResponseObjectResource_attributes_definition : IComposedTypeWrapper, IParsable
@@ -132,14 +132,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsApp FlowWhatsApp { get; set; }
 #endif
-            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC? FlowWhatsAppWithAC { get; set; }
-#nullable restore
-#else
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC FlowWhatsAppWithAC { get; set; }
-#endif
             /// <summary>
             /// Creates a new instance of the appropriate class based on discriminator value
             /// </summary>
@@ -174,10 +166,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.FlowWhatsApp = new global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsApp();
                 }
-                else if("FlowWhatsAppWithAC".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
-                {
-                    result.FlowWhatsAppWithAC = new global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC();
-                }
                 return result;
             }
             /// <summary>
@@ -209,10 +197,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(FlowWhatsApp != null)
                 {
                     return FlowWhatsApp.GetFieldDeserializers();
-                }
-                else if(FlowWhatsAppWithAC != null)
-                {
-                    return FlowWhatsAppWithAC.GetFieldDeserializers();
                 }
                 return new Dictionary<string, Action<IParseNode>>();
             }
@@ -246,10 +230,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(FlowWhatsApp != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsApp>(null, FlowWhatsApp);
-                }
-                else if(FlowWhatsAppWithAC != null)
-                {
-                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowWhatsAppWithAC>(null, FlowWhatsAppWithAC);
                 }
             }
         }

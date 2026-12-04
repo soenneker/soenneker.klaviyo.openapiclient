@@ -26,6 +26,20 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public int? UsageMax { get; set; }
         /// <summary>Amount consumed against this usage type in the current period, rounded to 4 decimal places.</summary>
         public double? UsageUsed { get; set; }
+        /// <summary>Maximum usage allowed within window_name&apos;s current window, in unit. May be fractional when the window is sized as a percent of usage_max.</summary>
+        public double? WindowMax { get; set; }
+        /// <summary>Name of the shorter usage window currently enforced for this usage type (for example a weekly cap), if any. Null when no such window applies. The window fields describe the requesting account, which can differ from the account-family totals in usage_used and usage_max.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? WindowName { get; set; }
+#nullable restore
+#else
+        public string WindowName { get; set; }
+#endif
+        /// <summary>When window_name&apos;s current window resets, in UTC.</summary>
+        public DateTimeOffset? WindowResetsAt { get; set; }
+        /// <summary>Amount consumed within window_name&apos;s current window, in unit. Can exceed window_max.</summary>
+        public double? WindowUsed { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BillingUsageResponseObjectResource_attributes"/> and sets the default values.
         /// </summary>
@@ -57,6 +71,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "unit", n => { Unit = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.BillingUsageResponseObjectResource_attributes_unit>(); } },
                 { "usage_max", n => { UsageMax = n.GetIntValue(); } },
                 { "usage_used", n => { UsageUsed = n.GetDoubleValue(); } },
+                { "window_max", n => { WindowMax = n.GetDoubleValue(); } },
+                { "window_name", n => { WindowName = n.GetStringValue(); } },
+                { "window_resets_at", n => { WindowResetsAt = n.GetDateTimeOffsetValue(); } },
+                { "window_used", n => { WindowUsed = n.GetDoubleValue(); } },
             };
         }
         /// <summary>
@@ -72,6 +90,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.BillingUsageResponseObjectResource_attributes_unit>("unit", Unit);
             writer.WriteIntValue("usage_max", UsageMax);
             writer.WriteDoubleValue("usage_used", UsageUsed);
+            writer.WriteDoubleValue("window_max", WindowMax);
+            writer.WriteStringValue("window_name", WindowName);
+            writer.WriteDateTimeOffsetValue("window_resets_at", WindowResetsAt);
+            writer.WriteDoubleValue("window_used", WindowUsed);
             writer.WriteAdditionalData(AdditionalData);
         }
     }

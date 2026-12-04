@@ -62,6 +62,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string DynamicMediaTemplate { get; set; }
 #endif
+        /// <summary>The inbox_ttl_seconds property</summary>
+        public int? InboxTtlSeconds { get; set; }
         /// <summary>The ios_deep_link property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -102,6 +104,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #endif
         /// <summary>The static_asset_id property</summary>
         public int? StaticAssetId { get; set; }
+        /// <summary>The static_media_asset_id property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? StaticMediaAssetId { get; set; }
+#nullable restore
+#else
+        public string StaticMediaAssetId { get; set; }
+#endif
         /// <summary>The title property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -136,6 +146,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             BadgeConfig = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_badge_config.IncrementOne;
             BadgeValue = "1";
             Channel = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel.Push;
+            InboxTtlSeconds = 7776000;
             OpenAction = 0;
             PushType = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_push_type.Standard;
             Sound = false;
@@ -167,6 +178,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "channel", n => { Channel = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel>(); } },
                 { "content_available", n => { ContentAvailable = n.GetBoolValue(); } },
                 { "dynamic_media_template", n => { DynamicMediaTemplate = n.GetStringValue(); } },
+                { "inbox_ttl_seconds", n => { InboxTtlSeconds = n.GetIntValue(); } },
                 { "ios_deep_link", n => { IosDeepLink = n.GetStringValue(); } },
                 { "kv_pairs", n => { KvPairs = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs.CreateFromDiscriminatorValue); } },
                 { "mutable_content", n => { MutableContent = n.GetBoolValue(); } },
@@ -178,6 +190,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "sound", n => { Sound = n.GetBoolValue(); } },
                 { "sound_file_name", n => { SoundFileName = n.GetStringValue(); } },
                 { "static_asset_id", n => { StaticAssetId = n.GetIntValue(); } },
+                { "static_media_asset_id", n => { StaticMediaAssetId = n.GetStringValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
                 { "video_asset_id", n => { VideoAssetId = n.GetStringValue(); } },
                 { "web_url", n => { WebUrl = n.GetStringValue(); } },
@@ -199,6 +212,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel>("channel", Channel);
             writer.WriteBoolValue("content_available", ContentAvailable);
             writer.WriteStringValue("dynamic_media_template", DynamicMediaTemplate);
+            writer.WriteIntValue("inbox_ttl_seconds", InboxTtlSeconds);
             writer.WriteStringValue("ios_deep_link", IosDeepLink);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs>("kv_pairs", KvPairs);
             writer.WriteBoolValue("mutable_content", MutableContent);
@@ -210,6 +224,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteBoolValue("sound", Sound);
             writer.WriteStringValue("sound_file_name", SoundFileName);
             writer.WriteIntValue("static_asset_id", StaticAssetId);
+            writer.WriteStringValue("static_media_asset_id", StaticMediaAssetId);
             writer.WriteStringValue("title", Title);
             writer.WriteStringValue("video_asset_id", VideoAssetId);
             writer.WriteStringValue("web_url", WebUrl);

@@ -61,7 +61,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AbTestActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ActionOutputSplitActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ConditionalBranchActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContentExperimentActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CustomerHubBlockActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.EnrollFormActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.InternalServiceActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ListUpdateActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MultiBranchSplitActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendEmailActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendInternalAlertActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendPushNotificationActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendSmsActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWebhookActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TimeDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TriggerBranchActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.UpdateProfileActionLinkOnly"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AbTestActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ActionOutputSplitActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ConditionalBranchActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContentExperimentActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CustomerHubBlockActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.EnrollFormActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.InternalServiceActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ListUpdateActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MultiBranchSplitActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendEmailActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendInternalAlertActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendPushNotificationActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendSmsActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWebhookActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TimeDelayActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TriggerBranchActionLinkOnly"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.UpdateProfileActionLinkOnly"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FlowActionAnchorQueryResourceObject_attributes_definition : IComposedTypeWrapper, IParsable
@@ -210,14 +210,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppActionLinkOnly SendWhatsAppActionLinkOnly { get; set; }
 #endif
-            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly? SendWhatsAppWithACActionLinkOnly { get; set; }
-#nullable restore
-#else
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly SendWhatsAppWithACActionLinkOnly { get; set; }
-#endif
             /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateActionLinkOnly"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -332,10 +324,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.SendWhatsAppActionLinkOnly = new global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppActionLinkOnly();
                 }
-                else if("SendWhatsAppWithACActionLinkOnly".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
-                {
-                    result.SendWhatsAppWithACActionLinkOnly = new global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly();
-                }
                 else if("TargetDateActionLinkOnly".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
                 {
                     result.TargetDateActionLinkOnly = new global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateActionLinkOnly();
@@ -431,10 +419,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(SendWhatsAppActionLinkOnly != null)
                 {
                     return SendWhatsAppActionLinkOnly.GetFieldDeserializers();
-                }
-                else if(SendWhatsAppWithACActionLinkOnly != null)
-                {
-                    return SendWhatsAppWithACActionLinkOnly.GetFieldDeserializers();
                 }
                 else if(TargetDateActionLinkOnly != null)
                 {
@@ -532,10 +516,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(SendWhatsAppActionLinkOnly != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppActionLinkOnly>(null, SendWhatsAppActionLinkOnly);
-                }
-                else if(SendWhatsAppWithACActionLinkOnly != null)
-                {
-                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACActionLinkOnly>(null, SendWhatsAppWithACActionLinkOnly);
                 }
                 else if(TargetDateActionLinkOnly != null)
                 {

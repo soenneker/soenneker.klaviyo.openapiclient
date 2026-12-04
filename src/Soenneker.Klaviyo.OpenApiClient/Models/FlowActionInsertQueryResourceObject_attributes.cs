@@ -76,7 +76,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AbTestAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ActionOutputSplitAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CodeAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ConditionalBranchAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContentExperimentAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.InternalServiceAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ListUpdateAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MultiBranchSplitAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendEmailAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendInternalAlertAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendPushNotificationAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendSmsAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWebhookAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TimeDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TriggerBranchAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.UpdateProfileAction"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AbTestAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ActionOutputSplitAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CodeAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ConditionalBranchAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContentExperimentAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.InternalServiceAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ListUpdateAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MultiBranchSplitAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendEmailAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendInternalAlertAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendPushNotificationAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendSmsAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWebhookAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TimeDelayAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TriggerBranchAction"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.UpdateProfileAction"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class FlowActionInsertQueryResourceObject_attributes_definition : IComposedTypeWrapper, IParsable
@@ -209,14 +209,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppAction SendWhatsAppAction { get; set; }
 #endif
-            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction? SendWhatsAppWithACAction { get; set; }
-#nullable restore
-#else
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction SendWhatsAppWithACAction { get; set; }
-#endif
             /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateAction"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -323,10 +315,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.SendWhatsAppAction = new global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppAction();
                 }
-                else if("SendWhatsAppWithACAction".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
-                {
-                    result.SendWhatsAppWithACAction = new global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction();
-                }
                 else if("TargetDateAction".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
                 {
                     result.TargetDateAction = new global::Soenneker.Klaviyo.OpenApiClient.Models.TargetDateAction();
@@ -414,10 +402,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(SendWhatsAppAction != null)
                 {
                     return SendWhatsAppAction.GetFieldDeserializers();
-                }
-                else if(SendWhatsAppWithACAction != null)
-                {
-                    return SendWhatsAppWithACAction.GetFieldDeserializers();
                 }
                 else if(TargetDateAction != null)
                 {
@@ -507,10 +491,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(SendWhatsAppAction != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppAction>(null, SendWhatsAppAction);
-                }
-                else if(SendWhatsAppWithACAction != null)
-                {
-                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SendWhatsAppWithACAction>(null, SendWhatsAppWithACAction);
                 }
                 else if(TargetDateAction != null)
                 {

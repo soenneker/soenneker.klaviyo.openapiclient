@@ -52,6 +52,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #endif
         /// <summary>The mms_static_image_asset_id property</summary>
         public int? MmsStaticImageAssetId { get; set; }
+        /// <summary>The mms_static_media_asset_id property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? MmsStaticMediaAssetId { get; set; }
+#nullable restore
+#else
+        public string MmsStaticMediaAssetId { get; set; }
+#endif
         /// <summary>The shorten_links property</summary>
         public bool? ShortenLinks { get; set; }
         /// <summary>The template_id property</summary>
@@ -101,6 +109,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "message_hierarchy", n => { MessageHierarchy = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails.SMSChannelDetails_message_hierarchy>(global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails.SMSChannelDetails_message_hierarchy.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "mms_dynamic_image_template", n => { MmsDynamicImageTemplate = n.GetStringValue(); } },
                 { "mms_static_image_asset_id", n => { MmsStaticImageAssetId = n.GetIntValue(); } },
+                { "mms_static_media_asset_id", n => { MmsStaticMediaAssetId = n.GetStringValue(); } },
                 { "shorten_links", n => { ShortenLinks = n.GetBoolValue(); } },
                 { "template_id", n => { TemplateId = n.GetStringValue(); } },
                 { "text_message_type", n => { TextMessageType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails_text_message_type>(); } },
@@ -123,6 +132,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails.SMSChannelDetails_message_hierarchy>("message_hierarchy", MessageHierarchy);
             writer.WriteStringValue("mms_dynamic_image_template", MmsDynamicImageTemplate);
             writer.WriteIntValue("mms_static_image_asset_id", MmsStaticImageAssetId);
+            writer.WriteStringValue("mms_static_media_asset_id", MmsStaticMediaAssetId);
             writer.WriteBoolValue("shorten_links", ShortenLinks);
             writer.WriteStringValue("template_id", TemplateId);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails_text_message_type>("text_message_type", TextMessageType);

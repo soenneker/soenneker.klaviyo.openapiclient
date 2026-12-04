@@ -36,5 +36,21 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.BillingUsage.Item
         #pragma warning disable CS1591
         Usage_used,
         #pragma warning restore CS1591
+        [EnumMember(Value = "window_max")]
+        #pragma warning disable CS1591
+        Window_max,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "window_name")]
+        #pragma warning disable CS1591
+        Window_name,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "window_resets_at")]
+        #pragma warning disable CS1591
+        Window_resets_at,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "window_used")]
+        #pragma warning disable CS1591
+        Window_used,
+        #pragma warning restore CS1591
     }
 }

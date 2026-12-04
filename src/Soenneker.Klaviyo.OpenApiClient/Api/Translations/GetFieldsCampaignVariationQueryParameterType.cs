@@ -88,6 +88,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations
         #pragma warning disable CS1591
         DefinitionDetailsFrom_label,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.inbox_ttl_seconds")]
+        #pragma warning disable CS1591
+        DefinitionDetailsInbox_ttl_seconds,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.include_contact_card")]
         #pragma warning disable CS1591
         DefinitionDetailsInclude_contact_card,
@@ -111,6 +115,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations
         [EnumMember(Value = "definition.details.mms_static_image_asset_id")]
         #pragma warning disable CS1591
         DefinitionDetailsMms_static_image_asset_id,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.mms_static_media_asset_id")]
+        #pragma warning disable CS1591
+        DefinitionDetailsMms_static_media_asset_id,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.mutable_content")]
         #pragma warning disable CS1591
@@ -159,6 +167,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations
         [EnumMember(Value = "definition.details.static_asset_id")]
         #pragma warning disable CS1591
         DefinitionDetailsStatic_asset_id,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.static_media_asset_id")]
+        #pragma warning disable CS1591
+        DefinitionDetailsStatic_media_asset_id,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.subject")]
         #pragma warning disable CS1591
