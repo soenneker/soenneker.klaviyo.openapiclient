@@ -12,5 +12,9 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages
         #pragma warning disable CS1591
         Campaign,
         #pragma warning restore CS1591
+        [EnumMember(Value = "campaign-variations")]
+        #pragma warning disable CS1591
+        CampaignVariations,
+        #pragma warning restore CS1591
     }
 }

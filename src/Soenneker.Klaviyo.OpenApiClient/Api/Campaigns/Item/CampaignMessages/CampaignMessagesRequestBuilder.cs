@@ -22,7 +22,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages
         /// </summary>
         /// <param name="pathParameters">Path parameters for the request</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CampaignMessagesRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/api/campaigns/{id}/campaign-messages{?fields%5Bcampaign%2Dmessage%5D,fields%5Bcampaign%5D,include,page%5Bcursor%5D*}", pathParameters)
+        public CampaignMessagesRequestBuilder(Dictionary<string, object> pathParameters, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/api/campaigns/{id}/campaign-messages{?fields%5Bcampaign%2Dmessage%5D,fields%5Bcampaign%2Dvariation%5D,fields%5Bcampaign%5D,include,page%5Bcursor%5D*}", pathParameters)
         {
         }
         /// <summary>
@@ -30,7 +30,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages
         /// </summary>
         /// <param name="rawUrl">The raw URL to use for the request builder.</param>
         /// <param name="requestAdapter">The request adapter to use to execute the requests.</param>
-        public CampaignMessagesRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/api/campaigns/{id}/campaign-messages{?fields%5Bcampaign%2Dmessage%5D,fields%5Bcampaign%5D,include,page%5Bcursor%5D*}", rawUrl)
+        public CampaignMessagesRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/api/campaigns/{id}/campaign-messages{?fields%5Bcampaign%2Dmessage%5D,fields%5Bcampaign%2Dvariation%5D,fields%5Bcampaign%5D,include,page%5Bcursor%5D*}", rawUrl)
         {
         }
         /// <summary>
@@ -111,6 +111,16 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages
 #else
             [QueryParameter("fields%5Bcampaign%2Dmessage%5D")]
             public global::Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages.GetFieldsCampaignMessageQueryParameterType[] FieldscampaignMessage { get; set; }
+#endif
+            /// <summary>For more information please visit https://developers.klaviyo.com/en/v2026-10-15/reference/api-overview#sparse-fieldsets</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            [QueryParameter("fields%5Bcampaign%2Dvariation%5D")]
+            public global::Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages.GetFieldsCampaignVariationQueryParameterType[]? FieldscampaignVariation { get; set; }
+#nullable restore
+#else
+            [QueryParameter("fields%5Bcampaign%2Dvariation%5D")]
+            public global::Soenneker.Klaviyo.OpenApiClient.Api.Campaigns.Item.CampaignMessages.GetFieldsCampaignVariationQueryParameterType[] FieldscampaignVariation { get; set; }
 #endif
             /// <summary>For more information please visit https://developers.klaviyo.com/en/v2026-10-15/reference/api-overview#relationships</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

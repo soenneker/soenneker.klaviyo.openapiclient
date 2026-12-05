@@ -71,7 +71,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AgeGate"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockEmailConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Button"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Checkboxes"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShop"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimer"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Coupon"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CustomHTML"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.DateObject"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Dropdown"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Email"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.HTMLText"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Image"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MarketingTrackingConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.OptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.PhoneNumber"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RadioButtons"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Review"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ScratchCard"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SignupCounter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SMSDisclosure"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SpinToWin"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Text"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AgeGate"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.BackInStockEmailConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Button"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Checkboxes"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShop"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimer"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Coupon"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CustomHTML"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.DateObject"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Dropdown"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Email"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.HTMLText"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Image"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.MarketingTrackingConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.OptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.PhoneNumber"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RadioButtons"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Review"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ScratchCard"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SignupCounter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SMSDisclosure"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SpinToWin"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Text"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class RowV0_blocks : IComposedTypeWrapper, IParsable
@@ -268,6 +268,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.Text Text { get; set; }
 #endif
+            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            public global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea? TextArea { get; set; }
+#nullable restore
+#else
+            public global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea TextArea { get; set; }
+#endif
             /// <summary>
             /// Creates a new instance of the appropriate class based on discriminator value
             /// </summary>
@@ -374,6 +382,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.Text = new global::Soenneker.Klaviyo.OpenApiClient.Models.Text();
                 }
+                else if("TextArea".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+                {
+                    result.TextArea = new global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea();
+                }
                 return result;
             }
             /// <summary>
@@ -477,6 +489,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(Text != null)
                 {
                     return Text.GetFieldDeserializers();
+                }
+                else if(TextArea != null)
+                {
+                    return TextArea.GetFieldDeserializers();
                 }
                 return new Dictionary<string, Action<IParseNode>>();
             }
@@ -582,6 +598,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(Text != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Text>(null, Text);
+                }
+                else if(TextArea != null)
+                {
+                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.TextArea>(null, TextArea);
                 }
             }
         }

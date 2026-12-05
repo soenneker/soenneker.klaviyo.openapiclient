@@ -95,7 +95,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Close"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.GoToInbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.IafDeeplinkToScreen"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.IafOpenUrl"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.NextStep"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.OpenForm"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.PromotionalSMSSubscription"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Redirect"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ResendOptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SkipToSuccess"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubmitBackInStock"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubmitOptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubscribeViaSMS"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubscribeViaWhatsApp"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Close"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.GoToInbox"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.IafDeeplinkToScreen"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.IafOpenUrl"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.NextStep"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.OpenForm"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.PromotionalSMSSubscription"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.Redirect"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.ResendOptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SkipToSuccess"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubmitBackInStock"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubmitOptInCode"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubscribeViaSMS"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SubscribeViaWhatsApp"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class Image_action : IComposedTypeWrapper, IParsable
@@ -107,6 +107,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #nullable restore
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.Close Close { get; set; }
+#endif
+            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket"/></summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+            public global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket? CreateTicket { get; set; }
+#nullable restore
+#else
+            public global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket CreateTicket { get; set; }
 #endif
             /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.GoToInbox"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -226,6 +234,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.Close = new global::Soenneker.Klaviyo.OpenApiClient.Models.Close();
                 }
+                else if("CreateTicket".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
+                {
+                    result.CreateTicket = new global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket();
+                }
                 else if("GoToInbox".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
                 {
                     result.GoToInbox = new global::Soenneker.Klaviyo.OpenApiClient.Models.GoToInbox();
@@ -289,6 +301,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 if(Close != null)
                 {
                     return Close.GetFieldDeserializers();
+                }
+                else if(CreateTicket != null)
+                {
+                    return CreateTicket.GetFieldDeserializers();
                 }
                 else if(GoToInbox != null)
                 {
@@ -354,6 +370,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 if(Close != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Close>(null, Close);
+                }
+                else if(CreateTicket != null)
+                {
+                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CreateTicket>(null, CreateTicket);
                 }
                 else if(GoToInbox != null)
                 {
