@@ -14,7 +14,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The channel-specific content details for this variation</summary>
+        /// <summary>The channel-specific content details for this variation. For SMS, `message_hierarchy` must contain exactly two items in this order: an RCS item (`message_format` `RCS`), then an SMS fallback item (`message_format` `SMS`).</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Klaviyo.OpenApiClient.Models.VariationDefinition.VariationDefinition_details? Details { get; set; }

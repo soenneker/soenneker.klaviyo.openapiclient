@@ -24,7 +24,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Builder { get; set; }
 #endif
-        /// <summary>Campaign display color as a hex string (e.g. &apos;ff5733&apos;)</summary>
+        /// <summary>Campaign display color as a 6-digit hex string without &apos;#&apos; (e.g. &apos;ff5733&apos;)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Color { get; set; }

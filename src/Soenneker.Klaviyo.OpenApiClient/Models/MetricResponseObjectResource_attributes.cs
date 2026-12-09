@@ -30,6 +30,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_integration Integration { get; set; }
 #endif
+        /// <summary>Profile metrics have individual events available through the Events API. Aggregate metrics are pre-aggregated counts with no individual events.</summary>
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_metric_type? MetricType { get; set; }
         /// <summary>The name of the metric</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -73,6 +75,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             {
                 { "created", n => { Created = n.GetStringValue(); } },
                 { "integration", n => { Integration = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_integration>(global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_integration.CreateFromDiscriminatorValue); } },
+                { "metric_type", n => { MetricType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_metric_type>(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "updated", n => { Updated = n.GetStringValue(); } },
             };
@@ -86,6 +89,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("created", Created);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_integration>("integration", Integration);
+            writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MetricResponseObjectResource_attributes_metric_type>("metric_type", MetricType);
             writer.WriteStringValue("name", Name);
             writer.WriteStringValue("updated", Updated);
             writer.WriteAdditionalData(AdditionalData);

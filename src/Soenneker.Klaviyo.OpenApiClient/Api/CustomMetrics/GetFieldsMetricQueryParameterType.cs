@@ -20,6 +20,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.CustomMetrics
         #pragma warning disable CS1591
         Integration,
         #pragma warning restore CS1591
+        [EnumMember(Value = "metric_type")]
+        #pragma warning disable CS1591
+        Metric_type,
+        #pragma warning restore CS1591
         [EnumMember(Value = "name")]
         #pragma warning disable CS1591
         Name,
