@@ -146,7 +146,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             BadgeConfig = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_badge_config.IncrementOne;
             BadgeValue = "1";
             Channel = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel.Push;
-            InboxTtlSeconds = 7776000;
             OpenAction = 0;
             PushType = global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_push_type.Standard;
             Sound = false;

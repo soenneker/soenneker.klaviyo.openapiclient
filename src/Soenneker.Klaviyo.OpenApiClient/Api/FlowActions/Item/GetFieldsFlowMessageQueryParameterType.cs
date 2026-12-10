@@ -84,6 +84,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         #pragma warning disable CS1591
         DefinitionBody,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.carousel_cards")]
+        #pragma warning disable CS1591
+        DefinitionCarousel_cards,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.cc_email")]
         #pragma warning disable CS1591
         DefinitionCc_email,
@@ -103,6 +107,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         [EnumMember(Value = "definition.expiry_hours")]
         #pragma warning disable CS1591
         DefinitionExpiry_hours,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.fallback_body")]
+        #pragma warning disable CS1591
+        DefinitionFallback_body,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.fallback_title")]
+        #pragma warning disable CS1591
+        DefinitionFallback_title,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.from_email")]
         #pragma warning disable CS1591

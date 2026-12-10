@@ -56,6 +56,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Body { get; set; }
 #endif
+        /// <summary>The carousel_cards property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>? CarouselCards { get; set; }
+#nullable restore
+#else
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard> CarouselCards { get; set; }
+#endif
         /// <summary>The conversion_metric_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -71,6 +79,22 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #nullable restore
 #else
         public string DynamicImage { get; set; }
+#endif
+        /// <summary>The fallback_body property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FallbackBody { get; set; }
+#nullable restore
+#else
+        public string FallbackBody { get; set; }
+#endif
+        /// <summary>The fallback_title property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FallbackTitle { get; set; }
+#nullable restore
+#else
+        public string FallbackTitle { get; set; }
 #endif
         /// <summary>Not allowed on create.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -179,8 +203,11 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "badge", n => { Badge = n.GetBoolValue(); } },
                 { "badge_options", n => { BadgeOptions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options.CreateFromDiscriminatorValue); } },
                 { "body", n => { Body = n.GetStringValue(); } },
+                { "carousel_cards", n => { CarouselCards = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "conversion_metric_id", n => { ConversionMetricId = n.GetStringValue(); } },
                 { "dynamic_image", n => { DynamicImage = n.GetStringValue(); } },
+                { "fallback_body", n => { FallbackBody = n.GetStringValue(); } },
+                { "fallback_title", n => { FallbackTitle = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "image_id", n => { ImageId = n.GetStringValue(); } },
                 { "ios_link", n => { IosLink = n.GetStringValue(); } },
@@ -208,8 +235,11 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteBoolValue("badge", Badge);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>("badge_options", BadgeOptions);
             writer.WriteStringValue("body", Body);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>("carousel_cards", CarouselCards);
             writer.WriteStringValue("conversion_metric_id", ConversionMetricId);
             writer.WriteStringValue("dynamic_image", DynamicImage);
+            writer.WriteStringValue("fallback_body", FallbackBody);
+            writer.WriteStringValue("fallback_title", FallbackTitle);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("image_id", ImageId);
             writer.WriteStringValue("ios_link", IosLink);

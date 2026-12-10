@@ -176,6 +176,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows.Item.FlowActions
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageBody,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.carousel_cards")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageCarousel_cards,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.cc_email")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageCc_email,
@@ -195,6 +199,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows.Item.FlowActions
         [EnumMember(Value = "definition.data.main_action.data.message.expiry_hours")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageExpiry_hours,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.fallback_body")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageFallback_body,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.fallback_title")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageFallback_title,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.from_email")]
         #pragma warning disable CS1591
@@ -384,6 +396,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows.Item.FlowActions
         #pragma warning disable CS1591
         DefinitionDataMessageBody,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.carousel_cards")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageCarousel_cards,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.cc_email")]
         #pragma warning disable CS1591
         DefinitionDataMessageCc_email,
@@ -403,6 +419,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows.Item.FlowActions
         [EnumMember(Value = "definition.data.message.expiry_hours")]
         #pragma warning disable CS1591
         DefinitionDataMessageExpiry_hours,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.fallback_body")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageFallback_body,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.fallback_title")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageFallback_title,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.from_email")]
         #pragma warning disable CS1591

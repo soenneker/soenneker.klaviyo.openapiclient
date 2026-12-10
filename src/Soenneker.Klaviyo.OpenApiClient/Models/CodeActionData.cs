@@ -30,6 +30,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Name { get; set; }
 #endif
+        /// <summary>Flow action status.</summary>
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionData_status? Status { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionData"/> and sets the default values.
         /// </summary>
@@ -57,6 +59,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             {
                 { "code_function_id", n => { CodeFunctionId = n.GetStringValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
+                { "status", n => { Status = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionData_status>(); } },
             };
         }
         /// <summary>
@@ -68,6 +71,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("code_function_id", CodeFunctionId);
             writer.WriteStringValue("name", Name);
+            writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CodeActionData_status>("status", Status);
             writer.WriteAdditionalData(AdditionalData);
         }
     }
