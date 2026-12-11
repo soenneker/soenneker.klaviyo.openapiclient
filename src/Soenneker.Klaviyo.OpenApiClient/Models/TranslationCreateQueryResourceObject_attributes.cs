@@ -16,7 +16,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>The channel for this translation</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.TranslationCreateQueryResourceObject_attributes_channel? Channel { get; set; }
-        /// <summary>The fallback locale for this translation</summary>
+        /// <summary>The fallback locale for this translation. Must be the source locale or one of the target locales.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? FallbackLocale { get; set; }
