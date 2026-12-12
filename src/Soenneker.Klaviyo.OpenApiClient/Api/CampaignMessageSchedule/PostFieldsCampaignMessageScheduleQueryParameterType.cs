@@ -24,6 +24,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.CampaignMessageSchedule
         #pragma warning disable CS1591
         Strategy,
         #pragma warning restore CS1591
+        [EnumMember(Value = "throttle_interval")]
+        #pragma warning disable CS1591
+        Throttle_interval,
+        #pragma warning restore CS1591
         [EnumMember(Value = "throttle_unit")]
         #pragma warning disable CS1591
         Throttle_unit,

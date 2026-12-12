@@ -60,6 +60,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Campaigns
         #pragma warning disable CS1591
         DefinitionSend_optionsSend_times,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.send_options.throttle_interval")]
+        #pragma warning disable CS1591
+        DefinitionSend_optionsThrottle_interval,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.send_options.throttle_unit")]
         #pragma warning disable CS1591
         DefinitionSend_optionsThrottle_unit,

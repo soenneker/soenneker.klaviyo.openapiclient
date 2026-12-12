@@ -38,6 +38,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Classname { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -82,6 +90,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "additional_fields", n => { AdditionalFields = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.AdditionalField>(global::Soenneker.Klaviyo.OpenApiClient.Models.AdditionalField.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "block_animation", n => { BlockAnimation = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>(global::Soenneker.Klaviyo.OpenApiClient.Models.Animation.CreateFromDiscriminatorValue); } },
                 { "classname", n => { Classname = n.GetStringValue(); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ButtonProperties_display_device>()?.AsList(); } },
                 { "label", n => { Label = n.GetStringValue(); } },
             };
@@ -96,6 +105,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.AdditionalField>("additional_fields", AdditionalFields);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>("block_animation", BlockAnimation);
             writer.WriteStringValue("classname", Classname);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ButtonProperties_display_device>("display_device", DisplayDevice);
             writer.WriteStringValue("label", Label);
             writer.WriteAdditionalData(AdditionalData);

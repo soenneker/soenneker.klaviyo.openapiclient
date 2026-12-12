@@ -42,6 +42,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties.CountdownTimerProperties_configuration Configuration { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -84,6 +92,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "classname", n => { Classname = n.GetStringValue(); } },
                 { "clock_face", n => { ClockFace = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_clock_face>(); } },
                 { "configuration", n => { Configuration = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties.CountdownTimerProperties_configuration>(global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties.CountdownTimerProperties_configuration.CreateFromDiscriminatorValue); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_display_device>()?.AsList(); } },
                 { "label_format", n => { LabelFormat = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_label_format>(); } },
             };
@@ -100,6 +109,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteStringValue("classname", Classname);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_clock_face>("clock_face", ClockFace);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties.CountdownTimerProperties_configuration>("configuration", Configuration);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_display_device>("display_device", DisplayDevice);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CountdownTimerProperties_label_format>("label_format", LabelFormat);
             writer.WriteAdditionalData(AdditionalData);

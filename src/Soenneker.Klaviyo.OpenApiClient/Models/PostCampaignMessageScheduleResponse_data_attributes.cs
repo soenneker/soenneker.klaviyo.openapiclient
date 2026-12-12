@@ -21,6 +21,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public DateTimeOffset? SendTime { get; set; }
         /// <summary>The send strategy used for scheduling</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_strategy? Strategy { get; set; }
+        /// <summary>The number of throttle units between each batch of recipients. Present when strategy is &apos;throttled&apos;.</summary>
+        public int? ThrottleInterval { get; set; }
         /// <summary>The time unit each batch of recipients is sent over. Present when strategy is &apos;throttled&apos;.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_throttle_unit? ThrottleUnit { get; set; }
         /// <summary>Percentage of recipients sent to per throttle unit. Present when strategy is &apos;throttled&apos;.</summary>
@@ -53,6 +55,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "send_date", n => { SendDate = n.GetDateValue(); } },
                 { "send_time", n => { SendTime = n.GetDateTimeOffsetValue(); } },
                 { "strategy", n => { Strategy = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_strategy>(); } },
+                { "throttle_interval", n => { ThrottleInterval = n.GetIntValue(); } },
                 { "throttle_unit", n => { ThrottleUnit = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_throttle_unit>(); } },
                 { "throttling_percentage", n => { ThrottlingPercentage = n.GetIntValue(); } },
             };
@@ -67,6 +70,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteDateValue("send_date", SendDate);
             writer.WriteDateTimeOffsetValue("send_time", SendTime);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_strategy>("strategy", Strategy);
+            writer.WriteIntValue("throttle_interval", ThrottleInterval);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PostCampaignMessageScheduleResponse_data_attributes_throttle_unit>("throttle_unit", ThrottleUnit);
             writer.WriteIntValue("throttling_percentage", ThrottlingPercentage);
             writer.WriteAdditionalData(AdditionalData);

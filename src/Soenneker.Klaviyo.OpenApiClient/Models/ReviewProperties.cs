@@ -46,6 +46,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Content { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -100,6 +108,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "block_animation", n => { BlockAnimation = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>(global::Soenneker.Klaviyo.OpenApiClient.Models.Animation.CreateFromDiscriminatorValue); } },
                 { "classname", n => { Classname = n.GetStringValue(); } },
                 { "content", n => { Content = n.GetStringValue(); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ReviewProperties_display_device>()?.AsList(); } },
                 { "rating", n => { Rating = n.GetIntValue(); } },
                 { "review_id", n => { ReviewId = n.GetIntValue(); } },
@@ -120,6 +129,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>("block_animation", BlockAnimation);
             writer.WriteStringValue("classname", Classname);
             writer.WriteStringValue("content", Content);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ReviewProperties_display_device>("display_device", DisplayDevice);
             writer.WriteIntValue("rating", Rating);
             writer.WriteIntValue("review_id", ReviewId);

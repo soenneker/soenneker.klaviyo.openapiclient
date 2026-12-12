@@ -30,6 +30,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_times SendTimes { get; set; }
 #endif
+        /// <summary>The number of throttle units between each batch of recipients for throttled sends. For example, 15 with a throttle_unit of &apos;minute&apos; sends a batch every 15 minutes.</summary>
+        public int? ThrottleInterval { get; set; }
         /// <summary>The time unit each batch of recipients is sent over for throttled sends.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_throttle_unit? ThrottleUnit { get; set; }
         /// <summary>The throttling type for this message</summary>
@@ -64,6 +66,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "send_strategy", n => { SendStrategy = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_strategy>(); } },
                 { "send_time", n => { SendTime = n.GetDateTimeOffsetValue(); } },
                 { "send_times", n => { SendTimes = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_times>(global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_times.CreateFromDiscriminatorValue); } },
+                { "throttle_interval", n => { ThrottleInterval = n.GetIntValue(); } },
                 { "throttle_unit", n => { ThrottleUnit = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_throttle_unit>(); } },
                 { "throttling_type", n => { ThrottlingType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_throttling_type>(); } },
             };
@@ -80,6 +83,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_strategy>("send_strategy", SendStrategy);
             writer.WriteDateTimeOffsetValue("send_time", SendTime);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_send_times>("send_times", SendTimes);
+            writer.WriteIntValue("throttle_interval", ThrottleInterval);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_throttle_unit>("throttle_unit", ThrottleUnit);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.MessageSendOptions_throttling_type>("throttling_type", ThrottlingType);
             writer.WriteAdditionalData(AdditionalData);

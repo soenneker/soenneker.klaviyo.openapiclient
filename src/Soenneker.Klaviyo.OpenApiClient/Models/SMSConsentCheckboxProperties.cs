@@ -46,6 +46,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Classname { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -116,6 +124,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "channels", n => { Channels = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckboxProperties_channels>()?.AsList(); } },
                 { "checkbox_text", n => { CheckboxText = n.GetStringValue(); } },
                 { "classname", n => { Classname = n.GetStringValue(); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckboxProperties_display_device>()?.AsList(); } },
                 { "error_messages", n => { ErrorMessages = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ErrorMessages>(global::Soenneker.Klaviyo.OpenApiClient.Models.ErrorMessages.CreateFromDiscriminatorValue); } },
                 { "label", n => { Label = n.GetStringValue(); } },
@@ -136,6 +145,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckboxProperties_channels>("channels", Channels);
             writer.WriteStringValue("checkbox_text", CheckboxText);
             writer.WriteStringValue("classname", Classname);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSConsentCheckboxProperties_display_device>("display_device", DisplayDevice);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ErrorMessages>("error_messages", ErrorMessages);
             writer.WriteStringValue("label", Label);

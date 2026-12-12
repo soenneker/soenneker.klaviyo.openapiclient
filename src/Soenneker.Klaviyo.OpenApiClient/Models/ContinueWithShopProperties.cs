@@ -40,6 +40,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Classname { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -89,6 +97,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "block_animation", n => { BlockAnimation = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>(global::Soenneker.Klaviyo.OpenApiClient.Models.Animation.CreateFromDiscriminatorValue); } },
                 { "button_type", n => { ButtonType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_button_type>(); } },
                 { "classname", n => { Classname = n.GetStringValue(); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_display_device>()?.AsList(); } },
                 { "layout", n => { Layout = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_layout>(); } },
                 { "phone_consent", n => { PhoneConsent = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopPhoneConsent>(global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopPhoneConsent.CreateFromDiscriminatorValue); } },
@@ -105,6 +114,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>("block_animation", BlockAnimation);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_button_type>("button_type", ButtonType);
             writer.WriteStringValue("classname", Classname);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_display_device>("display_device", DisplayDevice);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopProperties_layout>("layout", Layout);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ContinueWithShopPhoneConsent>("phone_consent", PhoneConsent);

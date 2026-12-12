@@ -14,6 +14,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The number of throttle units between each batch of recipients: 1 to 59 when throttle_unit is &apos;minute&apos;, or 1 when it is &apos;hour&apos;.</summary>
+        public int? ThrottleInterval { get; set; }
         /// <summary>The time unit each batch of recipients is sent over: &apos;hour&apos; or &apos;minute&apos;.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.ThrottledOptions_throttle_unit? ThrottleUnit { get; set; }
         /// <summary>Percentage of recipients to send to per throttle unit (1, 2, 5, 10, 11, 13, 14, 17, 20, 25, 33, or 50)</summary>
@@ -44,6 +46,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "throttle_interval", n => { ThrottleInterval = n.GetIntValue(); } },
                 { "throttle_unit", n => { ThrottleUnit = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ThrottledOptions_throttle_unit>(); } },
                 { "throttling_percentage", n => { ThrottlingPercentage = n.GetIntValue(); } },
             };
@@ -55,6 +58,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteIntValue("throttle_interval", ThrottleInterval);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ThrottledOptions_throttle_unit>("throttle_unit", ThrottleUnit);
             writer.WriteIntValue("throttling_percentage", ThrottlingPercentage);
             writer.WriteAdditionalData(AdditionalData);

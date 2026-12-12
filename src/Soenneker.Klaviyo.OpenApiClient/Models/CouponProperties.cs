@@ -38,6 +38,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties.CouponProperties_coupon Coupon { get; set; }
 #endif
+        /// <summary>The display_conditions property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions? DisplayConditions { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions DisplayConditions { get; set; }
+#endif
         /// <summary>The display_device property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -82,6 +90,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "block_animation", n => { BlockAnimation = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>(global::Soenneker.Klaviyo.OpenApiClient.Models.Animation.CreateFromDiscriminatorValue); } },
                 { "classname", n => { Classname = n.GetStringValue(); } },
                 { "coupon", n => { Coupon = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties.CouponProperties_coupon>(global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties.CouponProperties_coupon.CreateFromDiscriminatorValue); } },
+                { "display_conditions", n => { DisplayConditions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions.CreateFromDiscriminatorValue); } },
                 { "display_device", n => { DisplayDevice = n.GetCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties_display_device>()?.AsList(); } },
                 { "success_message", n => { SuccessMessage = n.GetStringValue(); } },
             };
@@ -96,6 +105,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Animation>("block_animation", BlockAnimation);
             writer.WriteStringValue("classname", Classname);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties.CouponProperties_coupon>("coupon", Coupon);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayConditions>("display_conditions", DisplayConditions);
             writer.WriteCollectionOfEnumValues<global::Soenneker.Klaviyo.OpenApiClient.Models.CouponProperties_display_device>("display_device", DisplayDevice);
             writer.WriteStringValue("success_message", SuccessMessage);
             writer.WriteAdditionalData(AdditionalData);
