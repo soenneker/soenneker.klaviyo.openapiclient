@@ -40,6 +40,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #endif
         /// <summary>Show on.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_show_on? ShowOn { get; set; }
+        /// <summary>The variation property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.Variation? Variation { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.Variation Variation { get; set; }
+#endif
         /// <summary>The visibility property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -77,6 +85,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "layout_config", n => { LayoutConfig = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_layout_config>(global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_layout_config.CreateFromDiscriminatorValue); } },
                 { "layout_type", n => { LayoutType = n.GetStringValue(); } },
                 { "show_on", n => { ShowOn = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_show_on>(); } },
+                { "variation", n => { Variation = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Variation>(global::Soenneker.Klaviyo.OpenApiClient.Models.Variation.CreateFromDiscriminatorValue); } },
                 { "visibility", n => { Visibility = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Visibility>(global::Soenneker.Klaviyo.OpenApiClient.Models.Visibility.CreateFromDiscriminatorValue); } },
             };
         }
@@ -91,6 +100,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_layout_config>("layout_config", LayoutConfig);
             writer.WriteStringValue("layout_type", LayoutType);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DisplayOptions_show_on>("show_on", ShowOn);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Variation>("variation", Variation);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Visibility>("visibility", Visibility);
             writer.WriteAdditionalData(AdditionalData);
         }

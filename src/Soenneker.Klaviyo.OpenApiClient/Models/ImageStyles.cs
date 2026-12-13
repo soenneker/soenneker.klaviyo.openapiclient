@@ -22,6 +22,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string BackgroundColor { get; set; }
 #endif
+        /// <summary>The border_radius property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.ImageBorderRadius? BorderRadius { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.ImageBorderRadius BorderRadius { get; set; }
+#endif
         /// <summary>The drop_shadow property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -69,6 +77,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "background_color", n => { BackgroundColor = n.GetStringValue(); } },
+                { "border_radius", n => { BorderRadius = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageBorderRadius>(global::Soenneker.Klaviyo.OpenApiClient.Models.ImageBorderRadius.CreateFromDiscriminatorValue); } },
                 { "drop_shadow", n => { DropShadow = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageDropShadowStyles>(global::Soenneker.Klaviyo.OpenApiClient.Models.ImageDropShadowStyles.CreateFromDiscriminatorValue); } },
                 { "horizontal_alignment", n => { HorizontalAlignment = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageStyles_horizontal_alignment>(); } },
                 { "padding", n => { Padding = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Padding>(global::Soenneker.Klaviyo.OpenApiClient.Models.Padding.CreateFromDiscriminatorValue); } },
@@ -83,6 +92,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("background_color", BackgroundColor);
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageBorderRadius>("border_radius", BorderRadius);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageDropShadowStyles>("drop_shadow", DropShadow);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.ImageStyles_horizontal_alignment>("horizontal_alignment", HorizontalAlignment);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.Padding>("padding", Padding);

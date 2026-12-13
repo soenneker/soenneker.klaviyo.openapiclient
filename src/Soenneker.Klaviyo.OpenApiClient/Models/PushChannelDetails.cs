@@ -50,6 +50,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string Body { get; set; }
 #endif
+        /// <summary>The carousel_cards property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV0>? CarouselCards { get; set; }
+#nullable restore
+#else
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV0> CarouselCards { get; set; }
+#endif
         /// <summary>The channel property</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel? Channel { get; set; }
         /// <summary>The content_available property</summary>
@@ -61,6 +69,22 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #nullable restore
 #else
         public string DynamicMediaTemplate { get; set; }
+#endif
+        /// <summary>The fallback_body property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FallbackBody { get; set; }
+#nullable restore
+#else
+        public string FallbackBody { get; set; }
+#endif
+        /// <summary>The fallback_title property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? FallbackTitle { get; set; }
+#nullable restore
+#else
+        public string FallbackTitle { get; set; }
 #endif
         /// <summary>The inbox_ttl_seconds property</summary>
         public int? InboxTtlSeconds { get; set; }
@@ -174,9 +198,12 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "badge_config", n => { BadgeConfig = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_badge_config>(); } },
                 { "badge_value", n => { BadgeValue = n.GetStringValue(); } },
                 { "body", n => { Body = n.GetStringValue(); } },
+                { "carousel_cards", n => { CarouselCards = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV0>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV0.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "channel", n => { Channel = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel>(); } },
                 { "content_available", n => { ContentAvailable = n.GetBoolValue(); } },
                 { "dynamic_media_template", n => { DynamicMediaTemplate = n.GetStringValue(); } },
+                { "fallback_body", n => { FallbackBody = n.GetStringValue(); } },
+                { "fallback_title", n => { FallbackTitle = n.GetStringValue(); } },
                 { "inbox_ttl_seconds", n => { InboxTtlSeconds = n.GetIntValue(); } },
                 { "ios_deep_link", n => { IosDeepLink = n.GetStringValue(); } },
                 { "kv_pairs", n => { KvPairs = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs.CreateFromDiscriminatorValue); } },
@@ -208,9 +235,12 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_badge_config>("badge_config", BadgeConfig);
             writer.WriteStringValue("badge_value", BadgeValue);
             writer.WriteStringValue("body", Body);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV0>("carousel_cards", CarouselCards);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_channel>("channel", Channel);
             writer.WriteBoolValue("content_available", ContentAvailable);
             writer.WriteStringValue("dynamic_media_template", DynamicMediaTemplate);
+            writer.WriteStringValue("fallback_body", FallbackBody);
+            writer.WriteStringValue("fallback_title", FallbackTitle);
             writer.WriteIntValue("inbox_ttl_seconds", InboxTtlSeconds);
             writer.WriteStringValue("ios_deep_link", IosDeepLink);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannelDetails_kv_pairs>("kv_pairs", KvPairs);

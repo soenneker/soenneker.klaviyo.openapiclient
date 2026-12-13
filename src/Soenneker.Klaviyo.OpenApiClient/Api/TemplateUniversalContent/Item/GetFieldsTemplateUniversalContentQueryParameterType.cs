@@ -56,6 +56,18 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.TemplateUniversalContent.Item
         #pragma warning disable CS1591
         DefinitionDataDisplay_optionsShow_on,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.display_options.variation")]
+        #pragma warning disable CS1591
+        DefinitionDataDisplay_optionsVariation,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.display_options.variation.group_key")]
+        #pragma warning disable CS1591
+        DefinitionDataDisplay_optionsVariationGroup_key,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.display_options.variation.name")]
+        #pragma warning disable CS1591
+        DefinitionDataDisplay_optionsVariationName,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.display_options.visibility")]
         #pragma warning disable CS1591
         DefinitionDataDisplay_optionsVisibility,

@@ -59,10 +59,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         /// <summary>The carousel_cards property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
-        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>? CarouselCards { get; set; }
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2>? CarouselCards { get; set; }
 #nullable restore
 #else
-        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard> CarouselCards { get; set; }
+        public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2> CarouselCards { get; set; }
 #endif
         /// <summary>The conversion_metric_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -203,7 +203,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "badge", n => { Badge = n.GetBoolValue(); } },
                 { "badge_options", n => { BadgeOptions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options.CreateFromDiscriminatorValue); } },
                 { "body", n => { Body = n.GetStringValue(); } },
-                { "carousel_cards", n => { CarouselCards = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "carousel_cards", n => { CarouselCards = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "conversion_metric_id", n => { ConversionMetricId = n.GetStringValue(); } },
                 { "dynamic_image", n => { DynamicImage = n.GetStringValue(); } },
                 { "fallback_body", n => { FallbackBody = n.GetStringValue(); } },
@@ -235,7 +235,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteBoolValue("badge", Badge);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>("badge_options", BadgeOptions);
             writer.WriteStringValue("body", Body);
-            writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCard>("carousel_cards", CarouselCards);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2>("carousel_cards", CarouselCards);
             writer.WriteStringValue("conversion_metric_id", ConversionMetricId);
             writer.WriteStringValue("dynamic_image", DynamicImage);
             writer.WriteStringValue("fallback_body", FallbackBody);

@@ -5,7 +5,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 {
     /// <summary>The action type for a push notification action button.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-    public enum PushCarouselCard_action_type
+    public enum PushCarouselCardV2_action_type
     {
         [EnumMember(Value = "deep_link")]
         #pragma warning disable CS1591

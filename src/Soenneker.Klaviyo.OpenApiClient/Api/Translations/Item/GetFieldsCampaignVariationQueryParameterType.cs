@@ -60,6 +60,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations.Item
         #pragma warning disable CS1591
         DefinitionDetailsBody,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.carousel_cards")]
+        #pragma warning disable CS1591
+        DefinitionDetailsCarousel_cards,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.cc_email")]
         #pragma warning disable CS1591
         DefinitionDetailsCc_email,
@@ -79,6 +83,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations.Item
         [EnumMember(Value = "definition.details.dynamic_media_template")]
         #pragma warning disable CS1591
         DefinitionDetailsDynamic_media_template,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.fallback_body")]
+        #pragma warning disable CS1591
+        DefinitionDetailsFallback_body,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.fallback_title")]
+        #pragma warning disable CS1591
+        DefinitionDetailsFallback_title,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.from_email")]
         #pragma warning disable CS1591
