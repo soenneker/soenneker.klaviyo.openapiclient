@@ -98,7 +98,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string PhoneNumber { get; set; }
 #endif
-        /// <summary>Public URL of the business&apos;s privacy policy.</summary>
+        /// <summary>Public URL of the business&apos;s privacy policy. If omitted, the URL saved in the company&apos;s SMS disclosure settings is used. The request is rejected when neither is available.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? PrivacyPolicyUrl { get; set; }
@@ -106,7 +106,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string PrivacyPolicyUrl { get; set; }
 #endif
-        /// <summary>Public URL of the business&apos;s terms of service.</summary>
+        /// <summary>Public URL of the business&apos;s terms of service. If omitted, the URL saved in the company&apos;s SMS disclosure settings is used. The request is rejected when neither is available.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? TermsOfServiceUrl { get; set; }
