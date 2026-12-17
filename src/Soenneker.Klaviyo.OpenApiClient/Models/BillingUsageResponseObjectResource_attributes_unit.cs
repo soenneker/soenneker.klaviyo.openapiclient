@@ -11,6 +11,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         #pragma warning disable CS1591
         CAD,
         #pragma warning restore CS1591
+        [EnumMember(Value = "EUR")]
+        #pragma warning disable CS1591
+        EUR,
+        #pragma warning restore CS1591
         [EnumMember(Value = "USD")]
         #pragma warning disable CS1591
         USD,

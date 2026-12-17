@@ -72,6 +72,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #endif
         /// <summary>A sms message variation&apos;s text message type.Values match the Django OmniSMSTextMessageType (MESSAGE_FORMAT_*)    constants.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails_text_message_type? TextMessageType { get; set; }
+        /// <summary>The use_personalized_content property</summary>
+        public bool? UsePersonalizedContent { get; set; }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails"/> and sets the default values.
         /// </summary>
@@ -113,6 +115,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "shorten_links", n => { ShortenLinks = n.GetBoolValue(); } },
                 { "template_id", n => { TemplateId = n.GetStringValue(); } },
                 { "text_message_type", n => { TextMessageType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails_text_message_type>(); } },
+                { "use_personalized_content", n => { UsePersonalizedContent = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -136,6 +139,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteBoolValue("shorten_links", ShortenLinks);
             writer.WriteStringValue("template_id", TemplateId);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannelDetails_text_message_type>("text_message_type", TextMessageType);
+            writer.WriteBoolValue("use_personalized_content", UsePersonalizedContent);
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>

@@ -55,6 +55,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         #pragma warning disable CS1591
         COMPOSER_WEB_SCRAPED,
         #pragma warning restore CS1591
+        [EnumMember(Value = "HELPDESK_ATTACHMENT")]
+        #pragma warning disable CS1591
+        HELPDESK_ATTACHMENT,
+        #pragma warning restore CS1591
         [EnumMember(Value = "INTEGRATION")]
         #pragma warning disable CS1591
         INTEGRATION,

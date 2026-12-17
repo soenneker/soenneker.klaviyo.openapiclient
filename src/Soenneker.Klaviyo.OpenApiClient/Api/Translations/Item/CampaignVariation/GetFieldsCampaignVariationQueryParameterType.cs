@@ -200,6 +200,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations.Item.CampaignVariatio
         #pragma warning disable CS1591
         DefinitionDetailsTitle,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.details.use_personalized_content")]
+        #pragma warning disable CS1591
+        DefinitionDetailsUse_personalized_content,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.details.video_asset_id")]
         #pragma warning disable CS1591
         DefinitionDetailsVideo_asset_id,
