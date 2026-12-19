@@ -30,6 +30,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_additional_filters AdditionalFilters { get; set; }
 #endif
+        /// <summary>If true, tracking parameters are added to links in the notification.</summary>
+        public bool? AddTrackingParams { get; set; }
         /// <summary>The android_link property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -64,6 +66,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public List<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2> CarouselCards { get; set; }
 #endif
+        /// <summary>If true, the notification is sent with the iOS content-available flag so the app can wake in the background.</summary>
+        public bool? ContentAvailable { get; set; }
         /// <summary>The conversion_metric_id property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -112,6 +116,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string ImageId { get; set; }
 #endif
+        /// <summary>How long, in seconds, the message stays in the Mobile Inbox. Must be between 1 and 7776000 (90 days). If not set, the account&apos;s default Mobile Inbox expiration is used.</summary>
+        public int? InboxTtlSeconds { get; set; }
         /// <summary>The ios_link property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -128,6 +134,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_kv_pairs KvPairs { get; set; }
 #endif
+        /// <summary>If true, the notification is sent with the iOS mutable-content flag so a notification service extension can modify it.</summary>
+        public bool? MutableContent { get; set; }
         /// <summary>The name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -138,8 +146,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #endif
         /// <summary>See PushLinkAction in app.This is not a flow action, but the literal action that should be    taken when the push notification is tapped.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_on_open? OnOpen { get; set; }
+        /// <summary>Which device platform to send to: 0 for all, 1 for iOS, 2 for Android.</summary>
+        public int? PushPlatformTarget { get; set; }
         /// <summary>The type of push notification to send.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_push_type? PushType { get; set; }
+        /// <summary>If true, the push notification is also delivered to the in-app Mobile Inbox.</summary>
+        public bool? SendToInbox { get; set; }
+        /// <summary>If true, the notification is sent only to the profile&apos;s primary device.</summary>
+        public bool? SendToPrimary { get; set; }
         /// <summary>The smart_sending_enabled property</summary>
         public bool? SmartSendingEnabled { get; set; }
         /// <summary>The sound property</summary>
@@ -174,8 +188,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public FlowPushNotification()
         {
             AdditionalData = new Dictionary<string, object>();
+            AddTrackingParams = false;
             Badge = false;
+            ContentAvailable = false;
+            MutableContent = false;
             OnOpen = global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_on_open.Home;
+            PushPlatformTarget = 0;
+            SendToInbox = false;
+            SendToPrimary = false;
             SmartSendingEnabled = true;
             Sound = false;
         }
@@ -198,23 +218,30 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             return new Dictionary<string, Action<IParseNode>>
             {
                 { "action_buttons", n => { ActionButtons = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushActionButtonV2>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushActionButtonV2.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "add_tracking_params", n => { AddTrackingParams = n.GetBoolValue(); } },
                 { "additional_filters", n => { AdditionalFilters = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_additional_filters>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_additional_filters.CreateFromDiscriminatorValue); } },
                 { "android_link", n => { AndroidLink = n.GetStringValue(); } },
                 { "badge", n => { Badge = n.GetBoolValue(); } },
                 { "badge_options", n => { BadgeOptions = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options.CreateFromDiscriminatorValue); } },
                 { "body", n => { Body = n.GetStringValue(); } },
                 { "carousel_cards", n => { CarouselCards = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "content_available", n => { ContentAvailable = n.GetBoolValue(); } },
                 { "conversion_metric_id", n => { ConversionMetricId = n.GetStringValue(); } },
                 { "dynamic_image", n => { DynamicImage = n.GetStringValue(); } },
                 { "fallback_body", n => { FallbackBody = n.GetStringValue(); } },
                 { "fallback_title", n => { FallbackTitle = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "image_id", n => { ImageId = n.GetStringValue(); } },
+                { "inbox_ttl_seconds", n => { InboxTtlSeconds = n.GetIntValue(); } },
                 { "ios_link", n => { IosLink = n.GetStringValue(); } },
                 { "kv_pairs", n => { KvPairs = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_kv_pairs>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_kv_pairs.CreateFromDiscriminatorValue); } },
+                { "mutable_content", n => { MutableContent = n.GetBoolValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "on_open", n => { OnOpen = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_on_open>(); } },
+                { "push_platform_target", n => { PushPlatformTarget = n.GetIntValue(); } },
                 { "push_type", n => { PushType = n.GetEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_push_type>(); } },
+                { "send_to_inbox", n => { SendToInbox = n.GetBoolValue(); } },
+                { "send_to_primary", n => { SendToPrimary = n.GetBoolValue(); } },
                 { "smart_sending_enabled", n => { SmartSendingEnabled = n.GetBoolValue(); } },
                 { "sound", n => { Sound = n.GetBoolValue(); } },
                 { "title", n => { Title = n.GetStringValue(); } },
@@ -231,22 +258,29 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushActionButtonV2>("action_buttons", ActionButtons);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_additional_filters>("additional_filters", AdditionalFilters);
+            writer.WriteBoolValue("add_tracking_params", AddTrackingParams);
             writer.WriteStringValue("android_link", AndroidLink);
             writer.WriteBoolValue("badge", Badge);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification.FlowPushNotification_badge_options>("badge_options", BadgeOptions);
             writer.WriteStringValue("body", Body);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.PushCarouselCardV2>("carousel_cards", CarouselCards);
+            writer.WriteBoolValue("content_available", ContentAvailable);
             writer.WriteStringValue("conversion_metric_id", ConversionMetricId);
             writer.WriteStringValue("dynamic_image", DynamicImage);
             writer.WriteStringValue("fallback_body", FallbackBody);
             writer.WriteStringValue("fallback_title", FallbackTitle);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("image_id", ImageId);
+            writer.WriteIntValue("inbox_ttl_seconds", InboxTtlSeconds);
             writer.WriteStringValue("ios_link", IosLink);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_kv_pairs>("kv_pairs", KvPairs);
+            writer.WriteBoolValue("mutable_content", MutableContent);
             writer.WriteStringValue("name", Name);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_on_open>("on_open", OnOpen);
+            writer.WriteIntValue("push_platform_target", PushPlatformTarget);
             writer.WriteEnumValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowPushNotification_push_type>("push_type", PushType);
+            writer.WriteBoolValue("send_to_inbox", SendToInbox);
+            writer.WriteBoolValue("send_to_primary", SendToPrimary);
             writer.WriteBoolValue("smart_sending_enabled", SmartSendingEnabled);
             writer.WriteBoolValue("sound", Sound);
             writer.WriteStringValue("title", Title);

@@ -184,6 +184,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageCc_email,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.content_available")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageContent_available,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.conversion_metric_id")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageConversion_metric_id,
@@ -224,6 +228,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageImage_id,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.inbox_ttl_seconds")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageInbox_ttl_seconds,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.include_contact_card")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageInclude_contact_card,
@@ -240,6 +248,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageMessage_hierarchy,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.mutable_content")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageMutable_content,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.name")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageName,
@@ -252,6 +264,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessagePreview_text,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.push_platform_target")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessagePush_platform_target,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.push_type")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessagePush_type,
@@ -259,6 +275,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         [EnumMember(Value = "definition.data.main_action.data.message.reply_to_email")]
         #pragma warning disable CS1591
         DefinitionDataMain_actionDataMessageReply_to_email,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.send_to_inbox")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageSend_to_inbox,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.main_action.data.message.send_to_primary")]
+        #pragma warning disable CS1591
+        DefinitionDataMain_actionDataMessageSend_to_primary,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.main_action.data.message.shorten_links")]
         #pragma warning disable CS1591
@@ -404,6 +428,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMessageCc_email,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.content_available")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageContent_available,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.conversion_metric_id")]
         #pragma warning disable CS1591
         DefinitionDataMessageConversion_metric_id,
@@ -448,6 +476,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMessageImage_id,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.inbox_ttl_seconds")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageInbox_ttl_seconds,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.include_contact_card")]
         #pragma warning disable CS1591
         DefinitionDataMessageInclude_contact_card,
@@ -464,6 +496,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMessageMessage_hierarchy,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.mutable_content")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageMutable_content,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.name")]
         #pragma warning disable CS1591
         DefinitionDataMessageName,
@@ -476,6 +512,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         #pragma warning disable CS1591
         DefinitionDataMessagePreview_text,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.push_platform_target")]
+        #pragma warning disable CS1591
+        DefinitionDataMessagePush_platform_target,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.push_type")]
         #pragma warning disable CS1591
         DefinitionDataMessagePush_type,
@@ -483,6 +523,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Flows
         [EnumMember(Value = "definition.data.message.reply_to_email")]
         #pragma warning disable CS1591
         DefinitionDataMessageReply_to_email,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.send_to_inbox")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageSend_to_inbox,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.data.message.send_to_primary")]
+        #pragma warning disable CS1591
+        DefinitionDataMessageSend_to_primary,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.data.message.shorten_links")]
         #pragma warning disable CS1591

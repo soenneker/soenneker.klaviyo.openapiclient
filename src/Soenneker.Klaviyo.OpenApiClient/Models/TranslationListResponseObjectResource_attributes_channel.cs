@@ -15,6 +15,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         #pragma warning disable CS1591
         Mobile_push,
         #pragma warning restore CS1591
+        [EnumMember(Value = "smartling")]
+        #pragma warning disable CS1591
+        Smartling,
+        #pragma warning restore CS1591
         [EnumMember(Value = "sms")]
         #pragma warning disable CS1591
         Sms,

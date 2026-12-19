@@ -30,6 +30,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public bool? AddOrgPrefix { get; set; }
         /// <summary>The add_tracking_params property</summary>
         public bool? AddTrackingParams { get; set; }
+        /// <summary>The automation_id property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? AutomationId { get; set; }
+#nullable restore
+#else
+        public string AutomationId { get; set; }
+#endif
         /// <summary>The body property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -54,6 +62,8 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #else
         public string DynamicImage { get; set; }
 #endif
+        /// <summary>The expiry_hours property</summary>
+        public int? ExpiryHours { get; set; }
         /// <summary>Not allowed on create.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -143,9 +153,11 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 { "add_org_prefix", n => { AddOrgPrefix = n.GetBoolValue(); } },
                 { "add_tracking_params", n => { AddTrackingParams = n.GetBoolValue(); } },
                 { "additional_filters", n => { AdditionalFilters = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.FlowSms_additional_filters>(global::Soenneker.Klaviyo.OpenApiClient.Models.FlowSms_additional_filters.CreateFromDiscriminatorValue); } },
+                { "automation_id", n => { AutomationId = n.GetStringValue(); } },
                 { "body", n => { Body = n.GetStringValue(); } },
                 { "custom_tracking_params", n => { CustomTrackingParams = n.GetCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.UtmParam>(global::Soenneker.Klaviyo.OpenApiClient.Models.UtmParam.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "dynamic_image", n => { DynamicImage = n.GetStringValue(); } },
+                { "expiry_hours", n => { ExpiryHours = n.GetIntValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
                 { "image_id", n => { ImageId = n.GetStringValue(); } },
                 { "include_contact_card", n => { IncludeContactCard = n.GetBoolValue(); } },
@@ -170,9 +182,11 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteBoolValue("add_opt_out_language", AddOptOutLanguage);
             writer.WriteBoolValue("add_org_prefix", AddOrgPrefix);
             writer.WriteBoolValue("add_tracking_params", AddTrackingParams);
+            writer.WriteStringValue("automation_id", AutomationId);
             writer.WriteStringValue("body", Body);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Klaviyo.OpenApiClient.Models.UtmParam>("custom_tracking_params", CustomTrackingParams);
             writer.WriteStringValue("dynamic_image", DynamicImage);
+            writer.WriteIntValue("expiry_hours", ExpiryHours);
             writer.WriteStringValue("id", Id);
             writer.WriteStringValue("image_id", ImageId);
             writer.WriteBoolValue("include_contact_card", IncludeContactCard);

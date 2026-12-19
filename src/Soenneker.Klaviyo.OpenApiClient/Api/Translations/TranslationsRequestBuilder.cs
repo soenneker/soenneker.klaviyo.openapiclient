@@ -204,7 +204,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Translations
             [QueryParameter("fields%5Btranslation%5D")]
             public global::Soenneker.Klaviyo.OpenApiClient.Api.Translations.GetFieldsTranslationQueryParameterType[] Fieldstranslation { get; set; }
 #endif
-            /// <summary>For more information please visit https://developers.klaviyo.com/en/v2026-10-15/reference/api-overview#filtering&lt;br&gt;Allowed field(s)/operator(s):&lt;br&gt;`id`: `any`, `equals` (string)&lt;br&gt;`resource_type`: `equals` (string)&lt;br&gt;`channel`: `equals` (allowed values: `&apos;email&apos;`, `&apos;sms&apos;`, `&apos;mobile_push&apos;`, `&apos;whatsapp&apos;`, `&apos;web&apos;`)&lt;br&gt;`related_resource_id`: `equals` (string)</summary>
+            /// <summary>For more information please visit https://developers.klaviyo.com/en/v2026-10-15/reference/api-overview#filtering&lt;br&gt;Allowed field(s)/operator(s):&lt;br&gt;`id`: `any`, `equals` (string)&lt;br&gt;`resource_type`: `equals` (string)&lt;br&gt;`channel`: `equals` (allowed values: `&apos;email&apos;`, `&apos;sms&apos;`, `&apos;mobile_push&apos;`, `&apos;whatsapp&apos;`, `&apos;web&apos;`, `&apos;smartling&apos;`)&lt;br&gt;`related_resource_id`: `equals` (string)</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
             [QueryParameter("filter")]

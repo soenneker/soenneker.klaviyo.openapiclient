@@ -92,6 +92,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         #pragma warning disable CS1591
         DefinitionCc_email,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.content_available")]
+        #pragma warning disable CS1591
+        DefinitionContent_available,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.conversion_metric_id")]
         #pragma warning disable CS1591
         DefinitionConversion_metric_id,
@@ -136,6 +140,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         #pragma warning disable CS1591
         DefinitionImage_id,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.inbox_ttl_seconds")]
+        #pragma warning disable CS1591
+        DefinitionInbox_ttl_seconds,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.include_contact_card")]
         #pragma warning disable CS1591
         DefinitionInclude_contact_card,
@@ -152,6 +160,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         #pragma warning disable CS1591
         DefinitionMessage_hierarchy,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.mutable_content")]
+        #pragma warning disable CS1591
+        DefinitionMutable_content,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.name")]
         #pragma warning disable CS1591
         DefinitionName,
@@ -164,6 +176,10 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         #pragma warning disable CS1591
         DefinitionPreview_text,
         #pragma warning restore CS1591
+        [EnumMember(Value = "definition.push_platform_target")]
+        #pragma warning disable CS1591
+        DefinitionPush_platform_target,
+        #pragma warning restore CS1591
         [EnumMember(Value = "definition.push_type")]
         #pragma warning disable CS1591
         DefinitionPush_type,
@@ -171,6 +187,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.FlowActions.Item
         [EnumMember(Value = "definition.reply_to_email")]
         #pragma warning disable CS1591
         DefinitionReply_to_email,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.send_to_inbox")]
+        #pragma warning disable CS1591
+        DefinitionSend_to_inbox,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "definition.send_to_primary")]
+        #pragma warning disable CS1591
+        DefinitionSend_to_primary,
         #pragma warning restore CS1591
         [EnumMember(Value = "definition.shorten_links")]
         #pragma warning disable CS1591
