@@ -14,6 +14,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The data_sharing_and_selling property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingConsent? DataSharingAndSelling { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingConsent DataSharingAndSelling { get; set; }
+#endif
         /// <summary>The email property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -71,6 +79,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "data_sharing_and_selling", n => { DataSharingAndSelling = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingConsent>(global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingConsent.CreateFromDiscriminatorValue); } },
                 { "email", n => { Email = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.EmailChannel>(global::Soenneker.Klaviyo.OpenApiClient.Models.EmailChannel.CreateFromDiscriminatorValue); } },
                 { "mobile_push", n => { MobilePush = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannel>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannel.CreateFromDiscriminatorValue); } },
                 { "sms", n => { Sms = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannel>(global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannel.CreateFromDiscriminatorValue); } },
@@ -84,6 +93,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingConsent>("data_sharing_and_selling", DataSharingAndSelling);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.EmailChannel>("email", Email);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushChannel>("mobile_push", MobilePush);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSChannel>("sms", Sms);

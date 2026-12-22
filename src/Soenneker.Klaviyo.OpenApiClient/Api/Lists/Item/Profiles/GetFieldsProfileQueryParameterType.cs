@@ -172,6 +172,38 @@ namespace Soenneker.Klaviyo.OpenApiClient.Api.Lists.Item.Profiles
         #pragma warning disable CS1591
         Subscriptions,
         #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_selling,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.can_receive")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingCan_receive,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.consent")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingConsent,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.consent_timestamp")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingConsent_timestamp,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.created_timestamp")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingCreated_timestamp,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.last_updated")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingLast_updated,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.metadata")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingMetadata,
+        #pragma warning restore CS1591
+        [EnumMember(Value = "subscriptions.data_sharing_and_selling.valid_until")]
+        #pragma warning disable CS1591
+        SubscriptionsData_sharing_and_sellingValid_until,
+        #pragma warning restore CS1591
         [EnumMember(Value = "subscriptions.email")]
         #pragma warning disable CS1591
         SubscriptionsEmail,

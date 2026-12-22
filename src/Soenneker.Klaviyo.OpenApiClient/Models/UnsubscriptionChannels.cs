@@ -14,6 +14,14 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The data_sharing_and_selling property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingUnsubscriptionParameters? DataSharingAndSelling { get; set; }
+#nullable restore
+#else
+        public global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingUnsubscriptionParameters DataSharingAndSelling { get; set; }
+#endif
         /// <summary>The email property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -71,6 +79,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "data_sharing_and_selling", n => { DataSharingAndSelling = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingUnsubscriptionParameters>(global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingUnsubscriptionParameters.CreateFromDiscriminatorValue); } },
                 { "email", n => { Email = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.EmailUnsubscriptionParameters>(global::Soenneker.Klaviyo.OpenApiClient.Models.EmailUnsubscriptionParameters.CreateFromDiscriminatorValue); } },
                 { "push", n => { Push = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushUnsubscriptionParameters>(global::Soenneker.Klaviyo.OpenApiClient.Models.PushUnsubscriptionParameters.CreateFromDiscriminatorValue); } },
                 { "sms", n => { Sms = n.GetObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSUnsubscriptionParameters>(global::Soenneker.Klaviyo.OpenApiClient.Models.SMSUnsubscriptionParameters.CreateFromDiscriminatorValue); } },
@@ -84,6 +93,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.DataSharingAndSellingUnsubscriptionParameters>("data_sharing_and_selling", DataSharingAndSelling);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.EmailUnsubscriptionParameters>("email", Email);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.PushUnsubscriptionParameters>("push", Push);
             writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.SMSUnsubscriptionParameters>("sms", Sms);
