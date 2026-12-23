@@ -3,7 +3,7 @@ using System.Runtime.Serialization;
 using System;
 namespace Soenneker.Klaviyo.OpenApiClient.Models
 {
-    /// <summary>Operators for relative date filters.e.g. &quot;anniversary in the last 10 days&quot;</summary>
+    /// <summary>Operators for relative anniversary date filters.e.g. &quot;anniversary in the last 10 days&quot;. For date property filters    only, not for metric or list/segment membership timeframes.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum RelativeAnniversaryDateFilter_operator
     {

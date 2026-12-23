@@ -99,7 +99,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
             writer.WriteAdditionalData(AdditionalData);
         }
         /// <summary>
-        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeUntilNowDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateOperatorBaseRelativeDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateRangeFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.StaticDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.StaticDateRangeFilter"/>
+        /// Composed type wrapper for classes <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeUntilNowDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateOperatorBaseRelativeDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateRangeFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.StaticDateFilter"/>, <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.StaticDateRangeFilter"/>
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class SegmentsProfileMetricCondition_timeframe_filter : IComposedTypeWrapper, IParsable
@@ -119,14 +119,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
 #nullable restore
 #else
             public global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeUntilNowDateFilter AlltimeUntilNowDateFilter { get; set; }
-#endif
-            /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter"/></summary>
-#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
-#nullable enable
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter? RelativeAnniversaryDateFilter { get; set; }
-#nullable restore
-#else
-            public global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter RelativeAnniversaryDateFilter { get; set; }
 #endif
             /// <summary>Composed type representation for type <see cref="global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateOperatorBaseRelativeDateFilter"/></summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -178,10 +170,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 {
                     result.AlltimeUntilNowDateFilter = new global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeUntilNowDateFilter();
                 }
-                else if("RelativeAnniversaryDateFilter".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
-                {
-                    result.RelativeAnniversaryDateFilter = new global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter();
-                }
                 else if("RelativeDateOperatorBaseRelativeDateFilter".Equals(mappingValue, StringComparison.OrdinalIgnoreCase))
                 {
                     result.RelativeDateOperatorBaseRelativeDateFilter = new global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeDateOperatorBaseRelativeDateFilter();
@@ -213,10 +201,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(AlltimeUntilNowDateFilter != null)
                 {
                     return AlltimeUntilNowDateFilter.GetFieldDeserializers();
-                }
-                else if(RelativeAnniversaryDateFilter != null)
-                {
-                    return RelativeAnniversaryDateFilter.GetFieldDeserializers();
                 }
                 else if(RelativeDateOperatorBaseRelativeDateFilter != null)
                 {
@@ -250,10 +234,6 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
                 else if(AlltimeUntilNowDateFilter != null)
                 {
                     writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.AlltimeUntilNowDateFilter>(null, AlltimeUntilNowDateFilter);
-                }
-                else if(RelativeAnniversaryDateFilter != null)
-                {
-                    writer.WriteObjectValue<global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter>(null, RelativeAnniversaryDateFilter);
                 }
                 else if(RelativeDateOperatorBaseRelativeDateFilter != null)
                 {

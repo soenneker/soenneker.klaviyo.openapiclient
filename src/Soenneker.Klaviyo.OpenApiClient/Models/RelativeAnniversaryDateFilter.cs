@@ -14,7 +14,7 @@ namespace Soenneker.Klaviyo.OpenApiClient.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Operators for relative date filters.e.g. &quot;anniversary in the last 10 days&quot;</summary>
+        /// <summary>Operators for relative anniversary date filters.e.g. &quot;anniversary in the last 10 days&quot;. For date property filters    only, not for metric or list/segment membership timeframes.</summary>
         public global::Soenneker.Klaviyo.OpenApiClient.Models.RelativeAnniversaryDateFilter_operator? Operator { get; set; }
         /// <summary>The quantity property</summary>
         public int? Quantity { get; set; }
